@@ -17,8 +17,29 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+```
+import os
+os.environ["OPENBLAS_NUM_THREADS"]='1'
 
+import pandas as pd
+import numpy as np
+
+exam_data = {
+    'name': ['Anu', 'Ram', 'Sam', 'Raj'],
+    'score': [85, 90, 78, 92],
+    'attempts': [1, 2, 1, 3],
+    'qualify': ['yes', 'yes', 'no', 'yes']
+}
+
+labels = ['a', 'b', 'c', 'd']
+
+df = pd.DataFrame(exam_data, index=labels)
+
+print(df)
+```
 ## Output
 
+<img width="572" height="237" alt="image" src="https://github.com/user-attachments/assets/1034d674-89c5-4fc6-a384-0f31cff0debd" />
+
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.
